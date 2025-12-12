@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restricted text-area</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1a>Describe it below: </h1>
+    <div class="form-container">
+        <form>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name">
+<br>
+            <textarea id="description" type="textarea" name="description" rows=10 cols=50 placeholder="type here" maxlength="250"></textarea>
+            <span id="count">0/250</span>
+            <br>
+            <button>submit</button>
+        </form>
+    </div>
+</body>
+</html>
